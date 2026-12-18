@@ -1,4 +1,6 @@
 <img width="1746" height="434" alt="Miniprestexto1" src="https://github.com/user-attachments/assets/da668690-e8a1-4f55-ab74-f8b47ff5e4db" />
+By [oliver’s stuff](https://0liver.uk/products/minipresence/).
+
 
 MiniPresence is an incredibly small Windows app that shows a custom Discord Rich Presence while a chosen app
 is open. That's literally it.

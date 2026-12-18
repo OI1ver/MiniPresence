@@ -110,7 +110,7 @@ class MiniPresenceApp(ctk.CTk):
         )
         title = ctk.CTkLabel(
             titlebar,
-            text="MiniPresence",
+            text="MiniPresence by oliver’s stuff",
             font=(FONT, 12),
             text_color="#6a6a78",
             anchor="w",
